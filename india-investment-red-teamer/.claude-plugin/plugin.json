@@ -1,0 +1,7 @@
+{
+  "name": "india-investment-red-teamer",
+  "version": "0.1.0",
+  "description": "Transferable adversarial red-teamer for an investment pipeline. Assumes every asset-agent thesis is flawed and attacks it as an aggressive short-seller / counter-trend strategist — hidden assumptions, execution risks, macro headwinds, plus a web/news sweep for negative sentiment, regulatory change, and downgrades. Stateless critic (a future orchestrator runs the max-3-round loop); runs after an asset agent and before the Risk agent. Free web/news backbone + optional DPAPI-secured Trendlyne/ET Prime logins. Emits a structured red-team report with a convergence signal for downstream consumers.",
+  "author": { "name": "Utkarsh Vaibhav" },
+  "keywords": ["red-team", "adversarial", "short-seller", "investment", "india", "risk", "agent"]
+}

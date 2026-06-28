@@ -1,0 +1,15 @@
+{
+  "name": "utkarsh-red-teamer",
+  "owner": { "name": "Utkarsh Vaibhav" },
+  "metadata": {
+    "description": "Marketplace hosting the investment red-teamer plugin.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "india-investment-red-teamer",
+      "source": "./india-investment-red-teamer",
+      "description": "Adversarial short-seller / counter-trend critic that attacks asset-agent theses (hidden assumptions, execution risk, macro headwinds, downgrades, regulatory change). Stateless critic for an orchestrated max-3-round loop; free web/news backbone + optional DPAPI-secured Trendlyne/ET Prime; structured red-team report with convergence signal."
+    }
+  ]
+}
